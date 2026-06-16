@@ -1,0 +1,38 @@
+body{
+    background-color:cadetblue;
+    text-align: center;
+}
+
+h1{
+    color: black;
+    font-family: cursive;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+}
+
+#Texto{
+color: white;
+}
+
+.Contenedor{
+    font-family: cursive;
+    font-size: 30px;
+    color: black;
+}
+
+input{
+    font-size: 25px;
+    padding: 10px;
+}
+
+#resultado{
+    margin-top: 30px;
+}
+
+
+
+
+
+
